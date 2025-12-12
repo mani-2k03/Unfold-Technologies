@@ -1,0 +1,238 @@
+*{
+    margin: 0.1%;
+    padding: 0%;
+}
+body{
+    background:linear-gradient(rgba(255, 85, 0, 0.679));
+   
+}
+#nav_items{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    border-radius: 27px;
+    background:linear-gradient(rgb(103, 103, 103),white,rgb(117, 117, 117));
+    font-weight: 400;
+    width:100%;
+}
+
+#_home,#_models,#_about,#_contact{
+    padding: 24px;
+}
+
+#_log_btn{
+    height: 30px;
+    width: 160px;
+    padding: 20px;
+    margin-top: 10px;
+    margin-right: 20px;
+    background:linear-gradient(rgb(19, 92, 237),white,rgb(19, 92, 237));
+    border-radius: 30px;
+    font-size:medium;
+    font-weight: 600;
+}
+
+#_home:hover,#_models:hover,#_about:hover,#_contact:hover,#_log_btn:hover{
+    border: 5px solid rgba(0, 255, 13, 0.685);
+    cursor: pointer;
+}
+
+#car_cards,#car_cards_2,#car_cards_3{
+    background: rgb(252, 252, 252);
+    height: 520px;
+    width: 300px;
+    padding: 8px;
+    border-radius: 30px 30px;
+    margin:5%;
+}
+
+
+#car_cards .cars,#car_cards_2 .cars,#car_cards_3 .cars{
+    height: 300px;
+    position: relative;
+    background: #000;
+    border-radius: 30px 30px;
+    overflow: hidden;
+   
+}
+
+
+
+.cards{
+    margin-top: 6%;
+    background:lightseagreen;
+    display: flex;
+    border-radius: 20px;
+
+}
+
+#car_cards .cars img{
+height: 300px;
+top:0;
+bottom: 0;
+width: 400px;
+}
+
+#car_cards_2 .cars img{
+height: 300px;
+top:0;
+bottom: 0;
+width: 300px;
+}
+
+#car_cards_3 .cars img{
+height: 300px;
+top:0;
+bottom: 0;
+width: 300px;
+}
+
+#car_cards:hover,#car_cards_2:hover,#car_cards_3:hover{
+    cursor: pointer;
+    transform:scale(1.1);
+    border: 3px solid rgb(0, 0, 0);
+    border-style:groove;
+    
+}
+
+._scroll_left{
+    height: 70%;
+    width: 100%;
+    overflow-x: auto;
+    /* transform: skew(-200deg); */
+
+}
+
+._scroll_left::-webkit-scrollbar{
+    display: none;
+}
+
+._cars_left{
+    display: flex;
+    gap:100px;
+    animation: slides 30s infinite linear;
+    
+}
+
+._cars_left div {
+    background-color: rgba(6, 249, 172, 0.459);
+    align-items: center;
+    justify-content: center;
+    border-radius: 100px;
+
+}
+
+
+
+
+
+#copyright{
+    text-align: center;
+}
+
+/* a{
+    text-decoration: none;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+} */
+
+.car_models #car{
+    position: absolute;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+/* #_yellow_car{
+    background: #f7aeae;
+} */
+
+.blue_car img{
+   width: 350px;
+}
+
+
+
+#logo_text{
+    background-color: rgba(67, 69, 70, 0.855);
+}
+
+
+
+footer ul li{
+    
+    list-style: none;
+}
+.footer_{
+    color: white;
+    display: flex;
+    background: rgba(67, 69, 70, 0.855);
+    justify-content: space-between;
+    align-items: center;
+    border: 4px solid #ffaaaa3f;
+}
+@keyframes slides{
+    from{translate: 0;}
+    to{translate: -100%;}
+}
+
+.fa{
+    padding: 20px;
+    font-size: medium;
+    text-decoration: none;
+
+}
+
+.fa-facebook {
+    padding: 20px;
+  background: #3B5998;
+  color: white;
+  border-radius: 30%;
+  margin:10px;
+}
+
+.fa-instagram{
+    padding: 20px;
+    background-color: white;
+    color:#c33df4;
+    border-radius: 30%;
+    margin:10px;
+}
+
+.fa-linkedin{
+    background-color: #3B5998;
+    color: white;
+    font-weight: 500;
+    border-radius: 30%;
+    margin:10px;
+}
+
+.footer_right{
+    margin-left: 20%;
+    display: flex;
+}
+
+div #copyright{
+    text-align: center;
+    padding-top:0px;
+}
+
+
+
+#copyright:hover{
+    color: #ffffff;
+}
+
+.social_Accounts #facebook:hover,#linkedin:hover,#instagram:hover{
+    margin-top: 45px;
+    transform: scale(1.5);
+}
+
+#footer_company_logo{
+    height:200px;
+    background:linear-gradient(black,grey,white);
+    border-radius: 10%;
+}
+
+#footer_company_logo:hover{
+    border: 5px solid white;
+}
